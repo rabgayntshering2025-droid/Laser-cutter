@@ -18,5 +18,24 @@ A laser cutter is a computer-controlled (CNC) machine that uses a tightly focuse
 
 * *Add text or designs to engrave: Click the Text tool (A) on the left, type your text, and place it inside your shape. Or use pinterest or googole to find a design.*
 
+## For example
+
+![](https://drive.google.com/thumbnail?id=1DNdzu2llDmgmdCzU7IjRz8kBrorZ60L7&sz=w400)
+
+### Best Materials for Laser Cutting
+
+|Material Category  | Examples | Typical Use Cases |
+| --- | --- | --- |
+| Woods | plywood | Keychains and designs  |
+|  box | Plain Box | For Prototype |
+| Acrylic | Acrylic | Keychains,design and cases|
+
+![](https://drive.google.com/thumbnail?id=1OFj1GiczJl6FksP4hYO_HvufWXocVBM0&sz=w400)
+
+![](https://drive.google.com/thumbnail?id=19Y1RJjtZBMPUhy6I-8SNmPsAa6ijo6BH&sz=w400)
+
+![](https://drive.google.com/thumbnail?id=1DfExQor1K6ESGidjOmIB6L8_JMHfejan&sz=w400)
+
+
 
 
