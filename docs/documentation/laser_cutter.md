@@ -4,6 +4,8 @@ A laser cutter is a computer-controlled (CNC) machine that uses a tightly focuse
 
 ## How to design and use Inkscape
 
+![](https://drive.google.com/thumbnail?id=1p4kNylwlRpAIy6YjvsVZoBPRm1a9YUTp&sz=w400)
+
 * *Set up your page size: Open Inkscape and press Shift + Ctrl + D. Change Display units to mm, then type in the width and height of your wood or acrylic*
 
 * *Draw the shape you want to cut out: Pick the Rectangle or Circle tool on the left toolbar and draw your outer border (for example, a 60 mm × 30 mm keychain tag). If you need a hole, draw a small 4 mm circle inside it.*
@@ -35,6 +37,14 @@ A laser cutter is a computer-controlled (CNC) machine that uses a tightly focuse
 ![](https://drive.google.com/thumbnail?id=19Y1RJjtZBMPUhy6I-8SNmPsAa6ijo6BH&sz=w400)
 
 ![](https://drive.google.com/thumbnail?id=1DfExQor1K6ESGidjOmIB6L8_JMHfejan&sz=w400)
+
+# Epilog Laser Cutter
+
+**Epilog Laser is a leading American manufacturer of CO2, fiber, and galvo laser engraving, cutting, and marking. systems Founded in 1988 and headquartered in Golden, Colorado, the company designs and builds high-precision laser machines used across schools, small businesses, and industrial manufacturing facilities**
+
+![](https://drive.google.com/thumbnail?id=18vGRchqISgaXJJDOqB20n0IhvPX51-lc&sz=w400)
+
+
 
 
 
