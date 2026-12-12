@@ -32,20 +32,61 @@ A laser cutter is a computer-controlled (CNC) machine that uses a tightly focuse
 |  box | Plain Box | For Prototype |
 | Acrylic | Acrylic | Keychains,design and cases|
 
-![](https://drive.google.com/thumbnail?id=1OFj1GiczJl6FksP4hYO_HvufWXocVBM0&sz=w400)
+![](https://drive.google.com/thumbnail?id=1OFj1GiczJl6FksP4hYO_HvufWXocVBM0&sz=w300)
 
-![](https://drive.google.com/thumbnail?id=19Y1RJjtZBMPUhy6I-8SNmPsAa6ijo6BH&sz=w400)
+![](https://drive.google.com/thumbnail?id=19Y1RJjtZBMPUhy6I-8SNmPsAa6ijo6BH&sz=w300)
 
-![](https://drive.google.com/thumbnail?id=1DfExQor1K6ESGidjOmIB6L8_JMHfejan&sz=w400)
+![](https://drive.google.com/thumbnail?id=1DfExQor1K6ESGidjOmIB6L8_JMHfejan&sz=w300)
 
 # Epilog Laser Cutter
 
 **Epilog Laser is a leading American manufacturer of CO2, fiber, and galvo laser engraving, cutting, and marking. systems Founded in 1988 and headquartered in Golden, Colorado, the company designs and builds high-precision laser machines used across schools, small businesses, and industrial manufacturing facilities**
 
-![](https://drive.google.com/thumbnail?id=18vGRchqISgaXJJDOqB20n0IhvPX51-lc&sz=w400)
+![](https://drive.google.com/thumbnail?id=18vGRchqISgaXJJDOqB20n0IhvPX51-lc&sz=w300)
+
+
+# What we can do with laser cutter.
+
+
+## Craft Projects
+
+**Gifts and keepsakes: Personalized keychains, coasters, pet tags, photo frames, and engraved cutting boards.**
+
+### Keychains
+
+![](https://drive.google.com/thumbnail?id=1Ip5v4kG6qaBiwA0kTXrNZepnrFL36JWh&sz=w300)
+
+
+**Home decor: Layered wood art, acrylic nightlights, wall clocks, signs, and plant markers.**
+
+### Wall Clock
 
 
 
+![](https://drive.google.com/thumbnail?id=1BJykWea5pAvZL7zRuXGB_Y1VY7ci2_kh&sz=w300)
 
+**Paper and textiles: Intricate greeting cards, stencils, and cut or engraved fabric patterns.**
 
+### Engraved fabric patterns
 
+![](https://drive.google.com/thumbnail?id=1Hgc9-xLJY1NLdhEXOIwYw2Z4SoPajm18&sz=w300)
+
+## Business Uses
+
+**Organizers and packaging: Custom boxes, drawer dividers, desk organizers, and retail displays.**
+
+### Custom Boxes
+
+![](https://drive.google.com/thumbnail?id=12TpGpQTkciaCMwDAI_WjpRO-NtnQ-snn&sz=w300)
+
+**Branding and signage: Business logos, awards, plaques, and product serial numbers or marks.**
+
+### Business Logos
+
+![](https://drive.google.com/thumbnail?id=1J0fREJoOhXOvWv5nLPi9sPdaMTTRJwyZ&sz=w300)
+
+**Prototyping and fabrication: Architectural models, mechanical parts, and precision metal or plastic components**
+
+###  Architectural Models
+
+![](https://drive.google.com/thumbnail?id=16XL5kwCqi3ZfcOEM6bRoSWKsFQLTb8A1&sz=w300)
