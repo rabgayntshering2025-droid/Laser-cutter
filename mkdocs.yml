@@ -157,3 +157,5 @@ nav:
       - "Mentor Mentee": documentation/mentor.md
 
       - RC Car: documentation/rc_car.md
+  - projects:
+      - RC Car: documentation/rc_car.md
