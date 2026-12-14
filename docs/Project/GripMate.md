@@ -28,3 +28,22 @@ GripMate is a wearable mechanical glove which helps people with disability(Hand)
 
 **6 Month**: Test grip force on lightweight plastic cups first, then heavier tools, adjusting cable tension so the fingers never hyperextend.
 
+---- 
+
+## System Architecture
+
+GripMate translates a simple user input into controlled finger movement via a tendon-driven mechanism:
+
+```text
+[Trigger: Surface EMG Sensor OR Opposite-Hand Push-Button]
+                           │
+                           ▼
+             [ESP32 / Arduino Microcontroller]
+                           │
+                           ▼
+         [2x High-Torque Metal-Gear Servos]
+                           │
+                           ▼
+   [Braided Tendon Cables + Finger Rings]
+
+   
