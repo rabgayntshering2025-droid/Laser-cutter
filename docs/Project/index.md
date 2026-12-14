@@ -20,13 +20,13 @@ Welcome to the my ideas on Three project
 <div class="card-grid" markdown>
 
 
-<div class="doc-card" style="background-image: url('https://drive.google.com/thumbnail?id=1_pUj3Bicn9kwNDZANdwKGOzc6j1yEcNX&sz=w500');" markdown>
+<div class="doc-card" style="background-image: url('https://drive.google.com/thumbnail?id=1INy-KCHImeoYfE2NOqDEu8SJglX38w_l&sz=w500');" markdown>
 
-### Basic Simulation
+### GripMate
 
-My Tinkercad simulation.
+My Project idea.
 
-[:octicons-arrow-right-24: Read Guide](basic_simulation.md)
+[:octicons-arrow-right-24: Read Guide](GripMate.md)
 
 </div>
 
