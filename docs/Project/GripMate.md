@@ -34,16 +34,85 @@ GripMate is a wearable mechanical glove which helps people with disability(Hand)
 
 GripMate translates a simple user input into controlled finger movement via a tendon-driven mechanism:
 
-```text
-[Trigger: Surface EMG Sensor OR Opposite-Hand Push-Button]
-                           │
-                           ▼
-             [ESP32 / Arduino Microcontroller]
-                           │
-                           ▼
-         [2x High-Torque Metal-Gear Servos]
-                           │
-                           ▼
-   [Braided Tendon Cables + Finger Rings]
 
-   
+
+
+[Trigger: Surface EMG Sensor OR Opposite-Hand Push-Button]
+
+->
+
+[ESP32 / Arduino Microcontroller]:
+
+ ![](https://drive.google.com/thumbnail?id=1EGn5GrpdxuC4TMH0QRRmUewWsc_4mJqR&sz=600)
+
+->
+
+[2x High-Torque Metal-Gear Servos]:
+
+ ![](https://drive.google.com/thumbnail?id=1q7V539SIybbyr-Uf8dku5qfUjdgWfHRW&sz=400)
+
+->
+
+[BraidedCables + Finger Rings]:
+
+ ![](https://drive.google.com/thumbnail?id=1wCgWhTErQk7ihSqRk_wFM__A20I8T-An&sz=600)
+
+ 
+
+
+
+
+## Things needed.
+
+### 1. 3D Printer
+
+* **To print the design of GripMate with the measurements of user forearm,cuff and wrist.**
+
+### 2. Laser Cutter 
+
+* **To create a straps and hang a keychain or a name tag to know the owner**
+
+### 3. Vinyl cutter
+
+* **To make it more beautifull or to mak eit more aesthetic.**
+
+
+## Safety Measures
+
+
+Because GripMate applies mechanical force to human joints, the following hardware and software safeguards are built into every version:
+
+* Physical blocks printed onto the finger hinges prevent backward (hyperextension) movement even if a cable tangles or a servo malfunctions.
+
+*  All Velcro straps use wide pull-tabs so the entire cuff can be removed in under 3 seconds using the opposite hand.
+
+**Straps**:
+
+![](https://drive.google.com/thumbnail?id=1wglVsHbqcjqgAptt1uWywTRTsZjrKyUB&sz=800)
+
+
+* **Current Fuse:** A fuse protects the battery rail in case a motor stalls against a heavy object.
+
+**Fuse**: 
+
+ ![](https://drive.google.com/thumbnail?id=1xuadGftgPMygf2Vbx5MVkdIEHTvEZ3sk&sz=600)
+
+* **Skin Care :** Neoprene padding is removable and washable; inspect skin after the first 15-minute session for any redness or pressure marks.
+
+**Neoprene padding** :
+
+ ![](https://drive.google.com/thumbnail?id=1QeIKhTLQcG9UgB6YCOipfjYHRMmsSo6o&sz=w300)
+
+
+## Sketches
+
+## MY draft sketch 
+
+**Gripmate(only)**: 
+
+
+
+
+
+**GripMate with Hand**:
+
