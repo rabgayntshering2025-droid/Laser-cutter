@@ -53,7 +53,7 @@ GripMate translates a simple user input into controlled finger movement via a te
 
 ->
 
-[BraidedCables + Finger Rings]:
+[BraidedCables]:
 
  ![](https://drive.google.com/thumbnail?id=1wCgWhTErQk7ihSqRk_wFM__A20I8T-An&sz=600)
 
@@ -106,15 +106,112 @@ Because GripMate applies mechanical force to human joints, the following hardwar
 
 ## Sketches
 
-## MY draft sketch 
+### MY draft sketch 
 
-**Gripmate(only)**: 
-
-
+**Gripmate**: 
 
 
 
-**GripMate with Hand**:
 
 
 
+## 3D design(tinkercad) Prototype V1
+
+
+## **First Phase**
+
+![](https://drive.google.com/thumbnail?id=1eKC73xiDlKuUWJnOMBGEg7EZvPExcMLb&sz=w400)
+
+---
+
+**This is design where I put my two motor(servo) and ESP32. It covers the cuff from the top and bottom with the help of straps.**
+
+
+
+## **Second Phase**
+
+![](https://drive.google.com/thumbnail?id=1jziReA4CDWkSNX6qF_Dvq9LBh5eog48j&sz=w400)
+
+---
+
+**This is finger holder which acts as a bridge between finger rings and the cuff,it is flexible.**
+
+
+## **Third Phase**
+
+![](https://drive.google.com/thumbnail?id=1ry29h_bkHkhjr3hV0LjajYsXplvzzXUT&sz=w400)
+
+---
+
+**This is finger rings which has 14 rings.It got three rings for each finger except thumb which has 2 finger rings and separated.It can be adjusted according to the user and sitituation.** 
+
+## **Final Phase**
+
+
+![](https://drive.google.com/thumbnail?id=1I32N-B6o_HaFkDHq1zRZbqG0oyDoTL88&sz=w400)
+
+
+---
+
+
+**This is my final design of my prototype v1.**
+
+
+# Circuit Design 
+
+#
+
+
+
+![](https://drive.google.com/thumbnail?id=1-lVKteAMuvjCRqVm8YtL3o1wurSc6o4A&sz=w400)
+
+## My working code.
+
+```
+
+#include <ESP32Servo.h>
+
+Servo servoPrimary;    // Index & Middle fingers
+Servo servoSecondary;  // Ring & Pinky fingers
+
+const int BUTTON_PIN = 14;
+const int EMG_PIN    = 34;
+const int SERVO1_PIN = 18;
+const int SERVO2_PIN = 19;
+
+// Safe angle limits (calibrate with Palden before tightening cables)
+const int OPEN_ANGLE   = 10;
+const int CLOSED_ANGLE = 115;
+
+bool isGripping = false;
+bool lastButtonState = HIGH;
+
+void setup() {
+  Serial.begin(115200);
+  pinMode(BUTTON_PIN, INPUT_PULLUP);
+  
+  servoPrimary.attach(SERVO1_PIN);
+  servoSecondary.attach(SERVO2_PIN);
+
+  // Start safely in open-hand position
+  servoPrimary.write(OPEN_ANGLE);
+  servoSecondary.write(OPEN_ANGLE);
+}
+
+void loop() {
+  bool currentButtonState = digitalRead(BUTTON_PIN);
+
+  // Toggle grip when push-button is pressed
+  if (lastButtonState == HIGH && currentButtonState == LOW) {
+    isGripping = !isGripping;
+    int targetAngle = isGripping ? CLOSED_ANGLE : OPEN_ANGLE;
+    
+    servoPrimary.write(targetAngle);
+    servoSecondary.write(targetAngle);
+    
+    Serial.println(isGripping ? "Grip: CLOSED" : "Grip: OPEN");
+    delay(250); // Debounce delay
+  }
+
+  lastButtonState = currentButtonState;
+}
