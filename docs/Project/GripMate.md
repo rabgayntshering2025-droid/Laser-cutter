@@ -116,3 +116,5 @@ Because GripMate applies mechanical force to human joints, the following hardwar
 
 **GripMate with Hand**:
 
+
+
