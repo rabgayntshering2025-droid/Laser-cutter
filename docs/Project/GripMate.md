@@ -14,7 +14,7 @@ GripMate is a wearable mechanical glove which helps people with disability(Hand)
 
 ## Why i am making this.
 
-**I am making this project because there are many people in thw world with hand problems which makes thier life difficult to work, eat, or drink.I am also hoping that, with the project that I could help my friend Palden who stuggles to hold or balance his hand.**
+**I am making this project because there are many people in thw world with hand problems which makes thier life difficult to work, eat, or drink.I am also hoping that, with the project that I could help my friend P who stuggles to hold or balance his hand.**
 
 ## Duration 
 
@@ -112,7 +112,7 @@ Because GripMate applies mechanical force to human joints, the following hardwar
 
 
 
-
+![](https://drive.google.com/thumbnail?id=14NGHSoSoIlFO4AHhkAwQb50LIx64BFcD&sz=w400)
 
 
 ## 3D design(tinkercad) Prototype V1
@@ -159,11 +159,33 @@ Because GripMate applies mechanical force to human joints, the following hardwar
 
 # Circuit Design 
 
-#
 
+**This is my simple Circuit**
 
 
 ![](https://drive.google.com/thumbnail?id=1-lVKteAMuvjCRqVm8YtL3o1wurSc6o4A&sz=w400)
+
+## Component Use
+
+* **ESP 32**: Reads the incoming trigger signal from the EMG sensor or push-button, checks software angle limits so fingers never hyperextend, and sends precise PWM timing signals to move the servos smoothly.
+
+* **3.7V LiPo Battery:**: It supplies energy to ESP 32 and motors.
+
+* **On/Off Toggle Switch**:Acts as a  power cutoff so user can turn the glove completely off when putting it on, taking it off, or storing it.
+
+* **Adapter**: Safely recharges the LiPo battery via USB-C.
+
+* **Push Button**: A switch worn on the opposite hand or shirt cuff—pressing it toggles the glove between open and closed grip if EMG placement is difficult.
+
+* **Servo 1**:(Index & Middle Fingers) motor that pulls the primary tendons for precision gripping (holding pens, spoons, and cup rims).
+
+* **Servo 2**:(Ring & Pinky Fingers):  motor that wraps the outer fingers around objects for extra stability and balance.
+
+
+
+
+
+
 
 ## My working code.
 
@@ -215,3 +237,5 @@ void loop() {
 
   lastButtonState = currentButtonState;
 }
+
+
