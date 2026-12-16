@@ -36,17 +36,25 @@ SpringSense changes the color of a water sample into a number that we can read:
 
 [Push Button]
 
+![](https://drive.google.com/thumbnail?id=1apegTth8vtw8BP57cwU-K_ssSI5OePR0&sz=w400)
+
 ->
 
 [ESP32-S3 Microcontroller turns on the white LED]
+
+![](https://drive.google.com/thumbnail?id=1EGn5GrpdxuC4TMH0QRRmUewWsc_4mJqR&sz=w400)
 
 ->
 
 [Light passes through the water sample]
 
+![](https://drive.google.com/thumbnail?id=1FNs1ZTmyXJlXjGuASS7XZysGYPCkqlfZ&sz=w400)
+
 ->
 
 [AS7341 Sensor measures the light in different colors]
+
+![](https://drive.google.com/thumbnail?id=1f_JFgqhudX-3pgbRXyfAGPl4O7TAk2x9&sz=w400)
 
 ->
 
@@ -128,6 +136,9 @@ Because SpringSense uses water, electricity and chemicals, these safety measures
 # Circuit Design
 
 **This is my simple circuit**
+
+
+![](https://drive.google.com/thumbnail?id=1HwDgVsItM2xX6eoeeFg8egUt4Edehs6Y&sz=w400)
 
 
 
