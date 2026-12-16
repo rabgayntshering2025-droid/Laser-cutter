@@ -163,7 +163,7 @@ Because GripMate applies mechanical force to human joints, the following hardwar
 **This is my simple Circuit**
 
 
-![](https://drive.google.com/thumbnail?id=1-lVKteAMuvjCRqVm8YtL3o1wurSc6o4A&sz=w400)
+![](https://drive.google.com/thumbnail?id=12MBtaYZMg3PibxuKvWn3s9FhjRgOLAU-&sz=w400)
 
 ## Component Use
 
@@ -182,6 +182,20 @@ Because GripMate applies mechanical force to human joints, the following hardwar
 * **Servo 2**:(Ring & Pinky Fingers):  motor that wraps the outer fingers around objects for extra stability and balance.
 
 
+* **16x2 I2C LCD Display**: displays  grip angle, batterystatus, or rehab repetition counts.
+
+* **3 LEDs**:
+Green: Hand open or  resting state.
+Yellow: Soft grip active
+Red: Maximum grip angle reached (safety limit indicator).
+
+* **Buzzer**:It gives a confirmation beep when the grip locks or releases.   
+
+
+
+## ScreenRecording of GripMate Demo
+
+[Watch the GripMate Demo Video on Google Drive](https://drive.google.com/file/d/12MBtaYZMg3PibxuKvWn3s9FhjRgOLAU-/view)
 
 
 
@@ -191,51 +205,97 @@ Because GripMate applies mechanical force to human joints, the following hardwar
 
 ```
 
+#include <Wire.h>
+#include <LiquidCrystal_I2C.h>
 #include <ESP32Servo.h>
 
-Servo servoPrimary;    // Index & Middle fingers
-Servo servoSecondary;  // Ring & Pinky fingers
+// Initialize 16x2 I2C LCD (address 0x27 or 0x3F)
+LiquidCrystal_I2C lcd(0x27, 16, 2);
 
-const int BUTTON_PIN = 14;
-const int EMG_PIN    = 34;
-const int SERVO1_PIN = 18;
-const int SERVO2_PIN = 19;
+Servo servoPrimary;
+Servo servoSecondary;
 
-// Safe angle limits (calibrate with Palden before tightening cables)
-const int OPEN_ANGLE   = 10;
-const int CLOSED_ANGLE = 115;
+// Pin Definitions
+const int EMG_PIN     = 34;
+const int POT_PIN     = 35;
+const int BUTTON_PIN  = 14;
+const int SERVO1_PIN  = 18;
+const int SERVO2_PIN  = 19;
+const int LED_GREEN   = 25;
+const int LED_YELLOW  = 26;
+const int LED_RED     = 27;
+const int BUZZER_PIN  = 32;
 
-bool isGripping = false;
-bool lastButtonState = HIGH;
+const int OPEN_ANGLE  = 10;
+bool isGripping       = false;
+bool lastButtonState  = HIGH;
 
 void setup() {
-  Serial.begin(115200);
   pinMode(BUTTON_PIN, INPUT_PULLUP);
-  
+  pinMode(LED_GREEN, OUTPUT);
+  pinMode(LED_YELLOW, OUTPUT);
+  pinMode(LED_RED, OUTPUT);
+  pinMode(BUZZER_PIN, OUTPUT);
+
   servoPrimary.attach(SERVO1_PIN);
   servoSecondary.attach(SERVO2_PIN);
 
-  // Start safely in open-hand position
-  servoPrimary.write(OPEN_ANGLE);
-  servoSecondary.write(OPEN_ANGLE);
+  lcd.init();
+  lcd.backlight();
+  lcd.setCursor(0, 0);
+  lcd.print("GripMate Pro v1");
+  delay(1000);
+
+  setGripState(false, 90);
 }
 
 void loop() {
-  bool currentButtonState = digitalRead(BUTTON_PIN);
+  // Read potentiometer to adjust max grip angle (45 deg to 120 deg)
+  int potValue = analogRead(POT_PIN);
+  int maxGripAngle = map(potValue, 0, 4095, 45, 120);
 
-  // Toggle grip when push-button is pressed
-  if (lastButtonState == HIGH && currentButtonState == LOW) {
+  // Check Push-Button press
+  bool currentButton = digitalRead(BUTTON_PIN);
+  if (lastButtonState == HIGH && currentButton == LOW) {
     isGripping = !isGripping;
-    int targetAngle = isGripping ? CLOSED_ANGLE : OPEN_ANGLE;
-    
-    servoPrimary.write(targetAngle);
-    servoSecondary.write(targetAngle);
-    
-    Serial.println(isGripping ? "Grip: CLOSED" : "Grip: OPEN");
-    delay(250); // Debounce delay
+    setGripState(isGripping, maxGripAngle);
+    beep(100);
+    delay(250); // Debounce
   }
+  lastButtonState = currentButton;
 
-  lastButtonState = currentButtonState;
+  // Update live angle preview on LCD
+  lcd.setCursor(0, 1);
+  lcd.print("Max Limit: ");
+  lcd.print(maxGripAngle);
+  lcd.print("d   ");
 }
 
+void setGripState(bool grip, int closedAngle) {
+  int targetAngle = grip ? closedAngle : OPEN_ANGLE;
+  servoPrimary.write(targetAngle);
+  servoSecondary.write(targetAngle);
 
+  // Update LEDs and LCD
+  lcd.setCursor(0, 0);
+  if (!grip) {
+    digitalWrite(LED_GREEN, HIGH);
+    digitalWrite(LED_YELLOW, LOW);
+    digitalWrite(LED_RED, LOW);
+    lcd.print("Status: OPEN    ");
+  } else if (closedAngle < 100) {
+    digitalWrite(LED_GREEN, LOW);
+    digitalWrite(LED_YELLOW, HIGH);
+    digitalWrite(LED_RED, LOW);
+    lcd.print("Status: SOFT    ");
+  } else {
+    digitalWrite(LED_GREEN, LOW);
+    digitalWrite(LED_YELLOW, LOW);
+    digitalWrite(LED_RED, HIGH);
+    lcd.print("Status: FIRM    ");
+  }
+}
+
+void beep(int durationMs) {
+  tone(BUZZER_PIN, 2000, durationMs);
+}
