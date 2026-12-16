@@ -37,7 +37,7 @@ My Project idea.
 
 My Project idea.
 
-[:octicons-arrow-right-24: Read Guide](Spectrometer(springSensor).md)
+[:octicons-arrow-right-24: Read Guide](SpectroMeter.md)
 
 </div>
 
