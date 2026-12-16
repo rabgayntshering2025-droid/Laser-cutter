@@ -31,6 +31,20 @@ My Project idea.
 </div>
 
 
+<div class="doc-card" style="background-image: url('https://drive.google.com/thumbnail?id=1D6QyHde3WjplmV8XWtNu9v-uL2UjCa-C&sz=w500');" markdown>
+
+### SpectroMeter
+
+My Project idea.
+
+[:octicons-arrow-right-24: Read Guide](GripMate.md)
+
+</div>
+
+
+
+
+
 
 
 
