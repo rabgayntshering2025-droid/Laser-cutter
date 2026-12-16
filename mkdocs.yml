@@ -160,4 +160,3 @@ nav:
   - Project:
       - Overview: Project/index.md
       - GripMate : Project/GripMate.md
-      - Spectrometer: Project/Spectrometer(springSensor).md
