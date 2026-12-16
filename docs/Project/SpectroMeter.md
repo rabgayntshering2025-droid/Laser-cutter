@@ -162,6 +162,7 @@ Because SpringSense uses water, electricity and chemicals, these safety measures
 
 This is my first version of the code. **I have not tested it on the device yet.** It shows raw readings, which still need correction.
 
+
 ```
 #include <Wire.h>
 #include <Adafruit_AS7341.h>
