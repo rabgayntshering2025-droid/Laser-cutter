@@ -1,6 +1,6 @@
 # Spectrometer Detector.(Spring sense)
 
-
+![](https://drive.google.com/thumbnail?id=1qEjn-dBDDUruO6vQsNt6sAxyEpUyHzgQ&sz=w400)
 
 SpringSense is a small handheld spectrometer which helps people to check their spring water. It shines light through a water sample and measures which colors of light pass through. When we add a testing reagent, the water changes color, and SpringSense can help us estimate how much of a substance is in it.
 
@@ -84,7 +84,7 @@ Because SpringSense uses water, electricity and chemicals, these safety measures
 
 ### My  sketch
 
-*Add your sketch here*
+
 
 ## 3D Design Prototype V1
 
@@ -92,10 +92,14 @@ Because SpringSense uses water, electricity and chemicals, these safety measures
 
 ---
 
+![](https://drive.google.com/thumbnail?id=1Fftxs3bKhNAs-13FkoWSJVqn11h_CRl1&sz=w400)
+
+
 **This is the main body, where I will put the ESP32-S3, PCB and battery.**
 
 ## **Second Phase**
 
+![](https://drive.google.com/thumbnail?id=1LRW4XOVzsJmiYXglUoSjoMEeot1XXi-C&sz=w400)
 
 
 ---
@@ -103,6 +107,8 @@ Because SpringSense uses water, electricity and chemicals, these safety measures
 **This is the sample holder. It keeps the cuvette (a small clear container) in the same position every time and blocks outside light.**
 
 ## **Third Phase**
+
+![](https://drive.google.com/thumbnail?id=1NTeuJ391Ib_cnTMjKeItfP8cHoOmMmVb&sz=w400)
 
 
 
@@ -112,6 +118,7 @@ Because SpringSense uses water, electricity and chemicals, these safety measures
 
 ## **Final Phase**
 
+![](https://drive.google.com/thumbnail?id=1HwDgVsItM2xX6eoeeFg8egUt4Edehs6Y&sz=w400)
 
 ---
 
@@ -135,6 +142,8 @@ Because SpringSense uses water, electricity and chemicals, these safety measures
 * **On/Off Switch**: It turns the device off when we are not using it.
 
 ## Demo Video
+
+[Watch the SpringSensor Demo Video on Google Drive](https://drive.google.com/file/d/19HpWmoqAmG-zHlDzjMz51imH4W4GaPkB/view)
 
 
 ## My Code
