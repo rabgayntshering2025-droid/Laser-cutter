@@ -14,7 +14,7 @@ GripMate is a wearable mechanical glove which helps people with disability(Hand)
 
 ## Why i am making this.
 
-**I am making this project because there are many people in thw world with hand problems which makes thier life difficult to work, eat, or drink.I am also hoping that, with the project that I could help my friend P who stuggles to hold or balance his hand.**
+**I am making this project because there are many people in the world with hand problems which makes thier life difficult to work, eat, or drink.I am also hoping that, with the project that I could help my friend  who stuggles to hold or balance his hand.**
 
 ## Duration 
 
