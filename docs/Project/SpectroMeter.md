@@ -2,7 +2,7 @@
 
 ![](https://drive.google.com/thumbnail?id=1qEjn-dBDDUruO6vQsNt6sAxyEpUyHzgQ&sz=w400)
 
-SpringSense is a small handheld spectrometer which helps people to check their spring water. It shines light through a water sample and measures which colors of light pass through. When we add a testing reagent, the water changes color, and SpringSense can help us estimate how much of a substance is in it.
+SpringSense is a small handheld spectrometer (Portable) which helps people to check their spring water. It shines light through a water sample and measures which colors of light pass through. When we add a testing reagent, the water changes color, and SpringSense can help us estimate how much of a substance is in it.
 
 ## Its Benefit
 
@@ -84,6 +84,7 @@ Because SpringSense uses water, electricity and chemicals, these safety measures
 
 ### My  sketch
 
+![](https://drive.google.com/thumbnail?id=1TeDTBS2MznuHfQaGHs9jONITfwoNOkk_&sz=w400)
 
 
 ## 3D Design Prototype V1
