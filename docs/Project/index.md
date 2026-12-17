@@ -20,6 +20,19 @@ Welcome to the my ideas on Three project
 <div class="card-grid" markdown>
 
 
+<div class="doc-card" style="background-image: url('https://drive.google.com/thumbnail?id=1D6QyHde3WjplmV8XWtNu9v-uL2UjCa-C&sz=w500');" markdown>
+
+### SpectroMeter(SpringSensor)
+
+My Project First idea.
+
+[:octicons-arrow-right-24: Read Guide](SpectroMeter.md)
+
+</div>
+
+
+
+
 <div class="doc-card" style="background-image: url('https://drive.google.com/thumbnail?id=1INy-KCHImeoYfE2NOqDEu8SJglX38w_l&sz=w500');" markdown>
 
 ### GripMate
@@ -30,16 +43,6 @@ My Project Second idea.
 
 </div>
 
-
-<div class="doc-card" style="background-image: url('https://drive.google.com/thumbnail?id=1D6QyHde3WjplmV8XWtNu9v-uL2UjCa-C&sz=w500');" markdown>
-
-### SpectroMeter(SpringSensor)
-
-My Project First idea.
-
-[:octicons-arrow-right-24: Read Guide](SpectroMeter.md)
-
-</div>
 
 <div class="doc-card" style="background-image: url('https://drive.google.com/thumbnail?id=1TDKz5O_QlEraXQYMVC1QqUUn5f2-dCCS&sz=w500');" markdown>
 
