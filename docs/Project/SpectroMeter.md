@@ -133,12 +133,21 @@ Because SpringSense uses water, electricity and chemicals, these safety measures
 
 **This is the final design of my prototype v1.**
 
+**Modified**
+
+
+![](https://drive.google.com/thumbnail?id=1-aPaEgBmvgYvU9F-Td-JqtYHiNQORFuE&sz=w400)
+
+
+
+![](https://drive.google.com/thumbnail?id=1eOatPPmKZbBuNAw8xVkrsl3XEgECCm1F&sz=w400)
+
+
 # Circuit Design
 
 **This is my simple circuit**
 
-
-![](https://drive.google.com/thumbnail?id=1HwDgVsItM2xX6eoeeFg8egUt4Edehs6Y&sz=w400)
+![](https://drive.google.com/thumbnail?id=1Y0REpMtQTccyd7b1dVHySiXNhTAb9p9c&sz=w400)
 
 
 
