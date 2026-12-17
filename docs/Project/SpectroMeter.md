@@ -143,12 +143,15 @@ Because SpringSense uses water, electricity and chemicals, these safety measures
 ![](https://drive.google.com/thumbnail?id=1eOatPPmKZbBuNAw8xVkrsl3XEgECCm1F&sz=w400)
 
 
+[View my project on Tinkercad](https://www.tinkercad.com/things/dpduYAw7t4P-spectrometer)
+
+
+
 # Circuit Design
 
 **This is my simple circuit**
 
 ![](https://drive.google.com/thumbnail?id=1Y0REpMtQTccyd7b1dVHySiXNhTAb9p9c&sz=w400)
-
 
 
 ## Components Used

@@ -156,6 +156,9 @@ Because GripMate applies mechanical force to human joints, the following hardwar
 
 **This is my final design of my prototype v1.**
 
+[View my project on Tinkercad](https://www.tinkercad.com/things/4kPlDnZsxns-grip-mate)
+
+
 
 # Circuit Design 
 
