@@ -41,6 +41,15 @@ My Project idea.
 
 </div>
 
+<div class="doc-card" style="background-image: url('https://drive.google.com/thumbnail?id=1TDKz5O_QlEraXQYMVC1QqUUn5f2-dCCS&sz=w500');" markdown>
+
+### SpectroMeter(SpringSensor)
+
+My Project idea.
+
+[:octicons-arrow-right-24: Read Guide](Freezedryer.md)
+
+</div>
 
 
 
