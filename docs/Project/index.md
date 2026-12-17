@@ -24,7 +24,7 @@ Welcome to the my ideas on Three project
 
 ### GripMate
 
-My Project idea.
+My Project Second idea.
 
 [:octicons-arrow-right-24: Read Guide](GripMate.md)
 
@@ -35,7 +35,7 @@ My Project idea.
 
 ### SpectroMeter(SpringSensor)
 
-My Project idea.
+My Project First idea.
 
 [:octicons-arrow-right-24: Read Guide](SpectroMeter.md)
 
@@ -45,7 +45,7 @@ My Project idea.
 
 ### Freeze Dryer
 
-My Project idea.
+My Project Third idea.
 
 [:octicons-arrow-right-24: Read Guide](Freezedryer.md)
 
